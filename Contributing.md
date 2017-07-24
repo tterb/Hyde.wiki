@@ -1,11 +1,13 @@
-# Contributing
 <br>
+
+# Contributing
 
 The following is a set of guidelines for contributing to this project. These are not rules, use your best judgment and feel free to propose changes to this document in a pull request.
 
 ### Code of Conduct
 This project adheres to the Contributor Covenant [code of conduct](http://contributor-covenant.org/version/1/4/). By participating, you are expected to uphold this code. Please report any unacceptable behavior to bstevensondev@gmail.com.
 
+<br>
 
 ## How Can I Contribute?
 
@@ -41,6 +43,7 @@ Users provide the best insight for improving a product. So always feel free to s
 * Avoid platform-dependent code on cross-platform applications.
 * Ensure that submitted code follows the style guidelines specified in the [Styleguide](#styleguide) below.  
 
+<br>
 
 ## Styleguides  
 
