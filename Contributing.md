@@ -5,9 +5,11 @@ The following is a set of guidelines for contributing to this project. These are
 ### Code of Conduct
 This project adheres to the Contributor Covenant [code of conduct](http://contributor-covenant.org/version/1/4/). By participating, you are expected to uphold this code. Please report any unacceptable behavior to bstevensondev@gmail.com.
 
-<br>
 
 ## How Can I Contribute?
+
+For those looking to contribute to the development of the project, I recommend using the `gulp watch` command, to provide preprocessor compilation and live-reload functionalities.  
+Also, if you're looking for an easy way to contribute to this project but aren't sure where to start, I've created a list of minor bugs and/or issues to be fixed before the projects initial release, which you can find [here](https://github.com/JonSn0w/Hyde/issues/1). 
 
 ### Reporting Bugs
 
@@ -41,7 +43,6 @@ Users provide the best insight for improving a product. So always feel free to s
 * Avoid platform-dependent code on cross-platform applications.
 * Ensure that submitted code follows the style guidelines specified in the [Styleguide](#styleguide) below.  
 
-<br>
 
 ## Styleguides  
 
@@ -81,5 +82,3 @@ Users provide the best insight for improving a product. So always feel free to s
 
 ------------------------------------------------------------    
 (*Adapted from the contribution guidelines of [Atom](https://github.com/atom)*)  
-
-<br>
