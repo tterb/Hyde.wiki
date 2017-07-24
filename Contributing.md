@@ -1,5 +1,3 @@
-<br>
-
 # Contributing
 
 The following is a set of guidelines for contributing to this project. These are not rules, use your best judgment and feel free to propose changes to this document in a pull request.
