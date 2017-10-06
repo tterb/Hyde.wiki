@@ -1,5 +1,3 @@
-<br>  
-
 **Thank you to all of the resources that inspired and/or contributed to the development of this project.**
 
 - [**Electron**](http://electron.atom.io/)
