@@ -1,13 +1,12 @@
-<br>  
-<img src="https://user-images.githubusercontent.com/16360374/28994511-76e45bbc-7984-11e7-9f77-55f0832ccb2e.png" height="185"/>
-<br><br>
+<br> 
+<p align="center">
+<img src="https://user-images.githubusercontent.com/16360374/31265210-83836858-aa22-11e7-9cbc-0514ec8c016a.png" height="240"/></p>
+<p align="center">
+<img src="https://user-images.githubusercontent.com/16360374/31265213-885438e4-aa22-11e7-8d86-b306a11bf7b2.png" height="125"></p>
 
-## [Keybindings](https://github.com/JonSn0w/Hyde/wiki/keybindings)
-
-## [Changelog](https://github.com/JonSn0w/Hyde/wiki/keybindings)
-
-## [Contributing](https://github.com/JonSn0w/Hyde/wiki/contributing)
-
-## [Credits](https://github.com/JonSn0w/Hyde/wiki/credits)
-
+<h1 align="center"><a href="https://github.com/JonSn0w/Hyde/wiki/keybindings">Keybindings</a></h1>
+<h1 align="center"><a href="https://github.com/JonSn0w/Hyde/wiki/changelog">Changelog</a></h1>
+<h1 align="center"><a href="https://github.com/JonSn0w/Hyde/wiki/contributing">Contributing</a></h1>
+<h1 align="center"><a href="https://github.com/JonSn0w/Hyde/blob/master/docs/CODE_OF_CONDUCT.md">Code of Conduct</a></h1>
+<h1 align="center"><a href="https://github.com/JonSn0w/Hyde/wiki/credits">Credits</a></h1>
 <br><br>
