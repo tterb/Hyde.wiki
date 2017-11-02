@@ -1,5 +1,4 @@
-<p align="left">
-<img src="https://user-images.githubusercontent.com/16360374/31265213-885438e4-aa22-11e7-8d86-b306a11bf7b2.png" height="125"></p>
+<p align="left"><img src="https://user-images.githubusercontent.com/16360374/32306910-d0726114-bf3a-11e7-87d4-1c243b479197.png" height="125"></p>
 
 <h2 align="left"><a href="https://github.com/JonSn0w/Hyde/wiki/keybindings">Keybindings</a></h2>
 <h2 align="left"><a href="https://github.com/JonSn0w/Hyde/wiki/changelog">Changelog</a></h2>
